@@ -6,7 +6,7 @@
 
     <groupId>org.Mouath</groupId>
     <artifactId>ParamFinder</artifactId>
-    <version>2.5.0</version>
+    <version>3.0.0</version>
 
     <properties>
         <maven.compiler.source>1.8</maven.compiler.source>
