@@ -1,6 +1,6 @@
 # ParamFinder v3.0 (12-Platform Deep Paginated Archive, JS Spider, `-all` & Zero-Duplicate Edition)
 
-Upgraded from [MouathA/ParamFinder](https://github.com/MouathA/ParamFinder) by **flysand-ZR-7 (DeZsec)** — zero external dependencies, pre-compiled Linux/macOS/Windows executable `ParamFinder.jar` (Java 8+).
+Built from scratch by **flysand-ZR-7 (DeZsec)** — a zero-dependency, cross-platform URL & parameter discovery engine shipped as a pre-compiled Linux/macOS/Windows executable `ParamFinder.jar` (Java 8+).
 
 ## Quick Install (Linux / macOS / Windows)
 

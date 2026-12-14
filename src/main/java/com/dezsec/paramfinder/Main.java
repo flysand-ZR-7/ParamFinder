@@ -1,4 +1,4 @@
-package org.Mouath;
+package com.dezsec.paramfinder;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
@@ -1469,7 +1469,7 @@ public class Main {
                 + " |  __/  | (_| | | |    | (_| | | | | | | | |  _|   | | | | | | | (_| | |  __/ | |\n"
                 + " |_|      \\__,_| |_|     \\__,_| |_| |_| |_| |_|     |_| |_| |_|  \\__,_|  \\___| |_|\n"
                 + "                                                      v" + VERSION + " (12-Platform Deep Paginated + JS Spider)\n"
-                + "\t\t\t\t\t\tOriginal: MouathA | Upgraded: flysand-ZR-7 (DeZsec)" + r + "\n");
+                + "\t\t\t\t\t\tCreated by flysand-ZR-7 (DeZsec)" + r + "\n");
     }
 
     private static void printUsage() {
